@@ -37,7 +37,7 @@ SLIDES_JS = r"""() => {
 
 PRICE_ROWS_JS = r"""() => [...document.querySelectorAll('.model')].map(r => {
   const t = s => { const e = r.querySelector(s); return e ? e.textContent.replace(/\s+/g, ' ').trim() : ''; };
-  return {name: t('.model-name'), price: t('.vejledende_kampagne_pris')};
+  return {name: t('.model-name'), price: t('.vejledende_kampagne_pris'), visible: r.offsetHeight > 0};
 }).filter(x => x.name && /\d/.test(x.price))"""
 
 
@@ -152,11 +152,16 @@ async def diagnose(page):
         pass
 
 
+def pick_visible(rows):
+    """Tabellen indeholder rækker for alle modeller, og kun den valgte models rækker vises. Er ingen synlige, bruges alle."""
+    return [r for r in rows if r.get("visible")] or rows
+
+
 async def settled_rows(frame, prev_sig, timeout=6000):
     """Venter til tabellen er skiftet efter et klik på en modelknap og er holdt op med at ændre sig."""
     last, t = None, 0
     while t < timeout:
-        rows = await frame.evaluate(PRICE_ROWS_JS)
+        rows = pick_visible(await frame.evaluate(PRICE_ROWS_JS))
         sig = [(r["name"], r["price"]) for r in rows]
         if rows and sig == last and (sig != prev_sig or t >= 3000):
             return rows, sig
@@ -174,13 +179,27 @@ async def collect_prices(page):
         print(f"[bmw] fandt ingen modelknapper på {PRICE_URL} (sidetitel: {await page.title()!r})")
         return {}
     slugs = await frame.eval_on_selector_all("button.serie", "els => els.map(e => e.dataset.slug)")
-    prices, prev = {}, None
+    prices, dupes, prev, printed = {}, {}, None, False
     for slug in slugs:
         await frame.evaluate("s => document.querySelector(`button.serie[data-slug='${s}']`).click()", slug)
         rows, prev = await settled_rows(frame, prev)
+        if not printed:
+            print(f"[bmw] prisliste ({slug}, {len(rows)} synlige rækker): {[(r['name'], r['price']) for r in rows]}")
+            printed = True
+        aliased = []
         for r in rows:
-            prices[r["name"]] = digits(r["price"])
-        print(f"[bmw] prisliste {slug}: {[(r['name'], r['price']) for r in rows]}")
+            name, price = r["name"], digits(r["price"])
+            if "touring" in slug and "touring" not in tokens(name):
+                # BMW's tabel mangler ordet 'Touring' i nogle navne under i5 Touring (fx 'i5 eDrive40 Fully Charged'):
+                # navnet gemmes med 'Touring', så det ikke forveksles med den tilsvarende sedan
+                name = f"{name} Touring"
+                aliased.append((name, price))
+            if name in prices and prices[name] != price:
+                dupes.setdefault(name, {prices[name]}).add(price)
+            prices.setdefault(name, price)  # første forekomst beholdes
+        print(f"[bmw] prisliste {slug}: {len(rows)} synlige rækker" + (f", 'Touring' tilføjet til: {aliased}" if aliased else ""))
+    if dupes:
+        print(f"[bmw] ADVARSEL: samme navn står flere gange i prislisten med forskellig pris (første bruges): {({k: sorted(v) for k, v in dupes.items()})}")
     print(f"[bmw] vejledende priser: {len(prices)} modeller/varianter fra {len(slugs)} modelknapper")
     return prices
 
