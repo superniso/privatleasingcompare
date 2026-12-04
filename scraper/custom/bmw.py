@@ -172,34 +172,50 @@ async def settled_rows(frame, prev_sig, timeout=6000):
 
 
 async def collect_prices(page):
-    """Vejledende priser for alle modeller: tryk på hver modelknap og læs tabellen. Returnerer {navn i prislisten: pris}."""
+    """Vejledende priser for alle modeller: tryk på hver modelknap og læs de synlige rækker. Returnerer {navn: pris}.
+    Tabellen indeholder en række pr. variant. Filtreringen på modelknapperne virker ikke altid i en automatisk browser
+    (ofte er alle rækker synlige), så den samlede liste i dokumentets rækkefølge er grundlaget."""
     await goto(page, PRICE_URL)
     frame = await find_frame(page, "button.serie")
     if not frame:
         print(f"[bmw] fandt ingen modelknapper på {PRICE_URL} (sidetitel: {await page.title()!r})")
         return {}
     slugs = await frame.eval_on_selector_all("button.serie", "els => els.map(e => e.dataset.slug)")
-    prices, dupes, prev, printed = {}, {}, None, False
+    lists, prev = {}, None
     for slug in slugs:
         await frame.evaluate("s => document.querySelector(`button.serie[data-slug='${s}']`).click()", slug)
-        rows, prev = await settled_rows(frame, prev)
-        if not printed:
-            print(f"[bmw] prisliste ({slug}, {len(rows)} synlige rækker): {[(r['name'], r['price']) for r in rows]}")
-            printed = True
-        aliased = []
-        for r in rows:
-            name, price = r["name"], digits(r["price"])
-            if "touring" in slug and "touring" not in tokens(name):
-                # BMW's tabel mangler ordet 'Touring' i nogle navne under i5 Touring (fx 'i5 eDrive40 Fully Charged'):
-                # navnet gemmes med 'Touring', så det ikke forveksles med den tilsvarende sedan
-                name = f"{name} Touring"
-                aliased.append((name, price))
-            if name in prices and prices[name] != price:
-                dupes.setdefault(name, {prices[name]}).add(price)
-            prices.setdefault(name, price)  # første forekomst beholdes
-        print(f"[bmw] prisliste {slug}: {len(rows)} synlige rækker" + (f", 'Touring' tilføjet til: {aliased}" if aliased else ""))
+        lists[slug], prev = await settled_rows(frame, prev)
+    full = max(lists.values(), key=len)  # den længste liste = alle rækker i dokumentets rækkefølge
+    print(f"[bmw] prisliste: {len(full)} rækker: {[(r['name'], r['price']) for r in full]}")
+    print(f"[bmw] synlige rækker pr. modelknap: { {k: len(v) for k, v in lists.items()} }")
+
+    prices, dupes, inferred = {}, {}, []
+
+    def add(name, price):
+        if name in prices and prices[name] != price:
+            dupes.setdefault(name, {prices[name]}).add(price)
+        prices.setdefault(name, price)  # første forekomst beholdes
+
+    def has_touring(i):
+        return 0 <= i < len(full) and "touring" in tokens(full[i]["name"])
+
+    for i, r in enumerate(full):
+        name, price = r["name"], digits(r["price"])
+        if name in prices and prices[name] != price and has_touring(i - 1) and has_touring(i + 1) and "touring" not in tokens(name):
+            # samme navn som en tidligere række, men stående mellem to Touring-rækker: BMW's tabel har glemt ordet 'Touring'
+            name = f"{name} Touring"
+            inferred.append((name, price))
+        add(name, price)
+    for slug, rows in lists.items():  # modelknapper, der faktisk filtrerer: rækker under en Touring-knap er Touring
+        if "touring" in slug and len(rows) < len(full):
+            for r in rows:
+                if "touring" not in tokens(r["name"]):
+                    add(f"{r['name']} Touring", digits(r["price"]))
+    if inferred:
+        print(f"[bmw] 'Touring' tilføjet til navne uden ordet (mellem to Touring-rækker i prislisten): {inferred}")
     if dupes:
-        print(f"[bmw] ADVARSEL: samme navn står flere gange i prislisten med forskellig pris (første bruges): {({k: sorted(v) for k, v in dupes.items()})}")
+        print(f"[bmw] ADVARSEL: samme navn står flere gange i prislisten med forskellig pris (første bruges): "
+              f"{({k: sorted(v) for k, v in dupes.items()})}")
     print(f"[bmw] vejledende priser: {len(prices)} modeller/varianter fra {len(slugs)} modelknapper")
     return prices
 
