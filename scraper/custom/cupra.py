@@ -8,7 +8,7 @@ _spec = importlib.util.spec_from_file_location("_semler", pathlib.Path(__file__)
 S = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(S)
 
-BASE = "https://www.cupradanmark.dk"
+BASE = "https://www.cupra.dk"   # cupradanmark.dk sender videre hertil
 OVERVIEW = BASE + "/online-privatleasing/"
 PRICE_BASE = "https://www.cupra.dk/prisliste"   # vejledende priser; fx /prisliste/raval/ (modelnavn uden "cupra-")
 CARD = ".card-model-leasing-list-item"
@@ -22,6 +22,64 @@ CARDS_JS = r"""() => [...document.querySelectorAll('.card-model-configuration')]
           prices: [...c.querySelectorAll('.card-prices-item')].map(i => t(i)),
           disclaimer: t(c.querySelector('.card-disclaimer'))};
 })"""
+
+
+EXPLORE_JS = r"""() => {
+  const txt = e => (e.innerText || '').replace(/\s+/g, ' ').trim();
+  const groups = [...document.querySelectorAll('[role=radiogroup]')].map(g => ({
+    label: g.getAttribute('aria-label') || '',
+    options: [...g.querySelectorAll('[role=radio]')].map(b => ({v: b.dataset.onlinePrivatleasingOption || '', t: txt(b).slice(0, 40), on: b.getAttribute('aria-checked') === 'true'}))}));
+  const heads = [...document.querySelectorAll('h1,h2,h3,[class*=step-title],[class*=headline]')].map(txt).filter(Boolean).slice(0, 12);
+  const prices = [...document.querySelectorAll('body *')].filter(e => e.children.length < 4 && txt(e).length < 120 &&
+      /Mdl\.? ydelse|Månedlig ydelse|kr\.?\s*\/\s*md/i.test(txt(e))).slice(0, 8).map(e => ({c: String(e.className || '').slice(0, 50), t: txt(e)}));
+  const btns = [...document.querySelectorAll('button, a.btn, [role=button]')].filter(b => b.offsetHeight > 0).map(txt).filter(Boolean).slice(0, 15);
+  return {url: location.href, gamle_kort: document.querySelectorAll('.card-model-leasing-list-item').length,
+          flow: document.querySelectorAll('[class*=conversion-flow]').length, groups, heads, prices, btns};
+}"""
+
+# vælger første mulighed i hver radiogruppe uden valg og trykker på en 'Næste'-agtig knap (ingen bestilling)
+ADVANCE_JS = r"""() => {
+  let n = 0;
+  document.querySelectorAll('[role=radiogroup]').forEach(g => {
+    const opts = [...g.querySelectorAll('[role=radio]')];
+    if (opts.length && !opts.some(o => o.getAttribute('aria-checked') === 'true')) { opts[0].click(); n++; }
+  });
+  const next = [...document.querySelectorAll('button, [role=button], a.btn')].find(b => b.offsetHeight > 0 &&
+      /^(næste|fortsæt|videre|vælg|se priser|beregn)/i.test((b.innerText || '').trim()));
+  if (next) { next.click(); n++; }
+  return n;
+}"""
+
+
+async def explore(page, steps=8):
+    """Skriver i loggen, hvordan siden er bygget, og går de første trin igennem, så vi kan se det nye flow."""
+    last = None
+    for step in range(steps):
+        info = await page.evaluate(EXPLORE_JS)
+        print(f"[cupra] flow-trin {step}: {info}")
+        sig = str(info)
+        if sig == last:
+            break
+        last = sig
+        try:
+            if not await page.evaluate(ADVANCE_JS):
+                break
+        except Exception as e:
+            print(f"[cupra] kunne ikke gå videre: {str(e)[:80]}")
+            break
+        await page.wait_for_timeout(1500)
+
+
+async def wait_for_cards(page, timeout_ms=25000):
+    """Venter på modelkortene uden at kræve, at det første kort er synligt (skjulte slides kan stå først)."""
+    waited = 0
+    while waited < timeout_ms:
+        if await page.evaluate("document.querySelectorAll('.card-model-leasing-list-item').length"):
+            return True
+        await page.mouse.wheel(0, 800)
+        await page.wait_for_timeout(1000)
+        waited += 1000
+    return False
 
 
 async def goto(page, url):
@@ -156,7 +214,10 @@ async def scrape(page):
     S.TAG = "cupra"
     S.WARNINGS.clear()
     await goto(page, OVERVIEW)
-    await page.wait_for_selector(CARD, timeout=30000)
+    if not await wait_for_cards(page):
+        print(f"[cupra] fandt ikke de gamle modelkort på {page.url} (sidetitel: {await page.title()!r}). Siden ser ud til at være ændret:")
+        await explore(page)
+        raise RuntimeError("Cupra har ændret siden: modelkortene findes ikke længere (se linjerne 'flow-trin' ovenfor)")
     await scroll(page)
     models = sorted(await slugs_on_page(page))
     print(f"[cupra] fandt {len(models)} modeller på oversigten: {models}")
@@ -164,7 +225,8 @@ async def scrape(page):
     for slug in models:
         try:
             await goto(page, f"{BASE}/online-privatleasing/{slug}/?type=configuration")
-            await page.wait_for_selector(CARD, timeout=30000)
+            if not await wait_for_cards(page):
+                raise RuntimeError(f"ingen udstyrsvarianter på modelsiden for {slug}")
             await scroll(page)
             variants = sorted(await variants_on_page(page, slug))
         except Exception as e:
