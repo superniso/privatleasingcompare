@@ -33,7 +33,10 @@ EXPLORE_JS = r"""() => {
   const prices = [...document.querySelectorAll('body *')].filter(e => e.children.length < 4 && txt(e).length < 120 &&
       /Mdl\.? ydelse|Månedlig ydelse|kr\.?\s*\/\s*md/i.test(txt(e))).slice(0, 8).map(e => ({c: String(e.className || '').slice(0, 50), t: txt(e)}));
   const btns = [...document.querySelectorAll('button, a.btn, [role=button]')].filter(b => b.offsetHeight > 0).map(txt).filter(Boolean).slice(0, 15);
-  return {url: location.href, gamle_kort: document.querySelectorAll('.card-model-leasing-list-item').length,
+  const cardEls = [...document.querySelectorAll('[class*="conversion-flow-card"]')].filter(e => e.offsetHeight > 0 && !e.parentElement.closest('[class*="conversion-flow-card"]'));
+  const cards = cardEls.slice(0, 6).map(e => ({tag: e.tagName, cls: String(e.className).slice(0, 60), href: e.getAttribute('href') || '', t: txt(e).slice(0, 90)}));
+  const first_card_html = cardEls.length ? cardEls[0].outerHTML.slice(0, 1500) : '';
+  return {url: location.href, cards, first_card_html, gamle_kort: document.querySelectorAll('.card-model-leasing-list-item').length,
           flow: document.querySelectorAll('[class*=conversion-flow]').length, groups, heads, prices, btns};
 }"""
 
@@ -47,6 +50,10 @@ ADVANCE_JS = r"""() => {
   const next = [...document.querySelectorAll('button, [role=button], a.btn')].find(b => b.offsetHeight > 0 &&
       /^(næste|fortsæt|videre|vælg|se priser|beregn)/i.test((b.innerText || '').trim()));
   if (next) { next.click(); n++; }
+  if (n === 0) {  // ingen valg og ingen 'næste'-knap: tryk på det første kort (fx en model), som i en trin-for-trin-guide
+    const card = [...document.querySelectorAll('[class*="conversion-flow-card"]')].find(e => e.offsetHeight > 0 && !e.parentElement.closest('[class*="conversion-flow-card"]'));
+    if (card) { (card.matches('a, button') ? card : (card.querySelector('a[href], button') || card)).click(); n++; }
+  }
   return n;
 }"""
 
