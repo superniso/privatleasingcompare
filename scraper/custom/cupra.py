@@ -1,92 +1,51 @@
-"""Cupra Danmark - privatleasing. Flow: oversigt (/online-privatleasing/) -> model (?type=configuration) ->
-udstyrsvariant (/<model>/<variant>/konfigurator/). På konfiguratorsiden vælges km (rullemenu) og førstegangsydelse
-(kort med radioknap), og opsummeringen til højre viser ydelse, gebyrer og totalomkostninger.
+"""Cupra Danmark - privatleasing (nyt flow). Oversigten (/online-privatleasing/) har ét kort pr. model. Hver model har en
+konfigurator (/online-privatleasing/konfigurator/<model>/), hvor man vælger km, førstegangsydelse og udstyrslinje, og så
+viser hver linje og hver motor sin "fra"-pris (månedlig ydelse ekskl. forsikring, uden dyre farver).
+Gebyr og løbetid læses fra betingelserne på siden. Nyprisen hentes fra prissiden på cupra.dk.
 Bruger hjælpefunktioner fra den delte Semler-scraper (_semler.py)."""
-import importlib.util, pathlib, re
+import importlib.util, json, pathlib, re
 
 _spec = importlib.util.spec_from_file_location("_semler", pathlib.Path(__file__).with_name("_semler.py"))
 S = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(S)
 
-BASE = "https://www.cupra.dk"   # cupradanmark.dk sender videre hertil
+BASE = "https://www.cupra.dk"
 OVERVIEW = BASE + "/online-privatleasing/"
-PRICE_BASE = "https://www.cupra.dk/prisliste"   # vejledende priser; fx /prisliste/raval/ (modelnavn uden "cupra-")
-CARD = ".card-model-leasing-list-item"
+PRICE_BASE = BASE + "/prisliste"   # vejledende priser; fx /prisliste/raval/ (modelnavn uden "cupra-")
 digits = S.digits
 
-# Kortene til valg af førstegangsydelse indeholder alt: navn, variant, ydelse, udbetaling, løbetid og total.
-CARDS_JS = r"""() => [...document.querySelectorAll('.card-model-configuration')].map(c => {
-  const t = el => el ? el.innerText.replace(/\s+/g, ' ').trim() : '';
-  return {model: t(c.querySelector('.card-headline h4')), variant: t(c.querySelector('.card-model')),
-          period: t(c.querySelector('.card-leasing-period')),
-          prices: [...c.querySelectorAll('.card-prices-item')].map(i => t(i)),
-          disclaimer: t(c.querySelector('.card-disclaimer'))};
-})"""
+FAMILIES_JS = r"""() => [...document.querySelectorAll('article.sf-conversion-flow-card')].map(c => ({
+  family: c.dataset.onlinePrivatleasingFamily || '',
+  name: ((c.querySelector('.sf-conversion-flow-card-name') || {}).innerText || '').trim()})).filter(x => x.family)"""
 
-
-EXPLORE_JS = r"""() => {
-  const txt = e => (e.innerText || '').replace(/\s+/g, ' ').trim();
-  const groups = [...document.querySelectorAll('[role=radiogroup]')].map(g => ({
-    label: g.getAttribute('aria-label') || '',
-    options: [...g.querySelectorAll('[role=radio]')].map(b => ({v: b.dataset.onlinePrivatleasingOption || '', t: txt(b).slice(0, 40), on: b.getAttribute('aria-checked') === 'true'}))}));
-  const heads = [...document.querySelectorAll('h1,h2,h3,[class*=step-title],[class*=headline]')].map(txt).filter(Boolean).slice(0, 12);
-  const prices = [...document.querySelectorAll('body *')].filter(e => e.children.length < 4 && txt(e).length < 120 &&
-      /Mdl\.? ydelse|Månedlig ydelse|kr\.?\s*\/\s*md/i.test(txt(e))).slice(0, 8).map(e => ({c: String(e.className || '').slice(0, 50), t: txt(e)}));
-  const btns = [...document.querySelectorAll('button, a.btn, [role=button]')].filter(b => b.offsetHeight > 0).map(txt).filter(Boolean).slice(0, 15);
-  const cardEls = [...document.querySelectorAll('[class*="conversion-flow-card"]')].filter(e => e.offsetHeight > 0 && !e.parentElement.closest('[class*="conversion-flow-card"]'));
-  const cards = cardEls.slice(0, 6).map(e => ({tag: e.tagName, cls: String(e.className).slice(0, 60), href: e.getAttribute('href') || '', t: txt(e).slice(0, 90)}));
-  const first_card_html = cardEls.length ? cardEls[0].outerHTML.slice(0, 1500) : '';
-  return {url: location.href, cards, first_card_html, gamle_kort: document.querySelectorAll('.card-model-leasing-list-item').length,
-          flow: document.querySelectorAll('[class*=conversion-flow]').length, groups, heads, prices, btns};
+STATE_JS = r"""() => {
+  const q = sel => [...document.querySelectorAll(sel)];
+  const txt = e => (e ? e.innerText.replace(/\s+/g, ' ').trim() : '');
+  const opts = label => q('[role=radiogroup]').filter(g => g.getAttribute('aria-label') === label).flatMap(g => [...g.querySelectorAll('[role=radio]')]);
+  const on = label => { const e = opts(label).find(b => b.getAttribute('aria-checked') === 'true'); return e ? (e.dataset.onlinePrivatleasingOption || '') : ''; };
+  const trimOn = q('[role=radio][data-online-privatleasing-trim]').find(b => b.getAttribute('aria-checked') === 'true');
+  return {
+    km: on('Kørsel pr. år'), dp: on('Førstegangsydelse'), trim: trimOn ? trimOn.dataset.onlinePrivatleasingTrim : '',
+    kms: opts('Kørsel pr. år').map(b => b.dataset.onlinePrivatleasingOption),
+    dps: opts('Førstegangsydelse').map(b => b.dataset.onlinePrivatleasingOption),
+    lines: q('[role=radio][data-online-privatleasing-trim]').map(b => ({trim: b.dataset.onlinePrivatleasingTrim,
+        disabled: !!b.disabled || String(b.className).includes('disabled'), price: txt(b.querySelector('.sf-conversion-flow-line-price strong'))})),
+    motors: q('[role=radio][data-online-privatleasing-variant]').map(b => ({id: b.dataset.onlinePrivatleasingVariant,
+        name: txt(b.querySelector('.sf-conversion-flow-variant-trim')), price: txt(b.querySelector('.sf-conversion-flow-variant-price strong')),
+        disabled: !!b.disabled}))
+  };
 }"""
 
-# vælger første mulighed i hver radiogruppe uden valg og trykker på en 'Næste'-agtig knap (ingen bestilling)
-ADVANCE_JS = r"""() => {
-  let n = 0;
-  document.querySelectorAll('[role=radiogroup]').forEach(g => {
-    const opts = [...g.querySelectorAll('[role=radio]')];
-    if (opts.length && !opts.some(o => o.getAttribute('aria-checked') === 'true')) { opts[0].click(); n++; }
-  });
-  const next = [...document.querySelectorAll('button, [role=button], a.btn')].find(b => b.offsetHeight > 0 &&
-      /^(næste|fortsæt|videre|vælg|se priser|beregn)/i.test((b.innerText || '').trim()));
-  if (next) { next.click(); n++; }
-  if (n === 0) {  // ingen valg og ingen 'næste'-knap: tryk på det første kort (fx en model), som i en trin-for-trin-guide
-    const card = [...document.querySelectorAll('[class*="conversion-flow-card"]')].find(e => e.offsetHeight > 0 && !e.parentElement.closest('[class*="conversion-flow-card"]'));
-    if (card) { (card.matches('a, button') ? card : (card.querySelector('a[href], button') || card)).click(); n++; }
-  }
-  return n;
+CLICK_JS = r"""([label, attr, v]) => {
+  const g = [...document.querySelectorAll('[role=radiogroup]')].find(x => x.getAttribute('aria-label') === label);
+  if (!g) return false;
+  const e = [...g.querySelectorAll('[role=radio]')].find(b => b.getAttribute(attr) === v);
+  if (!e || e.disabled) return false;
+  e.click();
+  return true;
 }"""
 
-
-async def explore(page, steps=8):
-    """Skriver i loggen, hvordan siden er bygget, og går de første trin igennem, så vi kan se det nye flow."""
-    last = None
-    for step in range(steps):
-        info = await page.evaluate(EXPLORE_JS)
-        print(f"[cupra] flow-trin {step}: {info}")
-        sig = str(info)
-        if sig == last:
-            break
-        last = sig
-        try:
-            if not await page.evaluate(ADVANCE_JS):
-                break
-        except Exception as e:
-            print(f"[cupra] kunne ikke gå videre: {str(e)[:80]}")
-            break
-        await page.wait_for_timeout(1500)
-
-
-async def wait_for_cards(page, timeout_ms=25000):
-    """Venter på modelkortene uden at kræve, at det første kort er synligt (skjulte slides kan stå først)."""
-    waited = 0
-    while waited < timeout_ms:
-        if await page.evaluate("document.querySelectorAll('.card-model-leasing-list-item').length"):
-            return True
-        await page.mouse.wheel(0, 800)
-        await page.wait_for_timeout(1000)
-        waited += 1000
-    return False
+OPT, TRIM = "data-online-privatleasing-option", "data-online-privatleasing-trim"
 
 
 async def goto(page, url):
@@ -97,24 +56,22 @@ async def goto(page, url):
     await S.click_consent(page, S.REJECT)
 
 
-async def scroll(page):
-    for _ in range(5):
-        await page.mouse.wheel(0, 1500)
-        await page.wait_for_timeout(400)
+async def settled_state(page, ok, timeout=8000):
+    """Venter til siden viser den ønskede tilstand og er holdt op med at ændre sig. None, hvis den ikke nås."""
+    last, t = None, 0
+    while t < timeout:
+        st = await page.evaluate(STATE_JS)
+        sig = json.dumps(st, ensure_ascii=False)
+        if ok(st) and sig == last:
+            return st
+        last = sig
+        await page.wait_for_timeout(350)
+        t += 350
+    return None
 
 
-async def slugs_on_page(page):
-    hrefs = await page.eval_on_selector_all(f"{CARD} a[href]", "els => els.map(e => e.getAttribute('href'))")
-    return {m.group(1) for h in hrefs if (m := re.search(r"/online-privatleasing/([^/?#]+)/?(?:[?#]|$)", h or ""))}
-
-
-async def variants_on_page(page, slug):
-    hrefs = await page.eval_on_selector_all(f"{CARD} a[href]", "els => els.map(e => e.getAttribute('href'))")
-    return {m.group(1) for h in hrefs if (m := re.search(rf"/online-privatleasing/{re.escape(slug)}/([^/?#]+)/konfigurator", h or ""))}
-
-
-def norm(text):
-    return " ".join((text or "").split()).casefold()
+async def click(page, label, attr, value):
+    return await page.evaluate(CLICK_JS, [label, attr, str(value)])
 
 
 # Prisboksene på cupra.dk: variantnavnet står nogle steder i kortet, andre steder (fx Tavascan) som en overskrift
@@ -159,107 +116,100 @@ def match_prices(rows, cards):
     return sorted({f"{r['model']} {r['variant']}" for r in rows if not r["new_price"]})
 
 
-async def settled_cards(page, prev_sig, timeout=6000):
-    """Venter til kortene er opdateret efter et km-skift (ydelserne ændrer sig) og er holdt op med at ændre sig."""
-    last, t = None, 0
-    while t < timeout:
-        cards = await page.evaluate(CARDS_JS)
-        sig = [(c["prices"], c["disclaimer"]) for c in cards]
-        if cards and sig == last and (sig != prev_sig or t >= 3000):
-            return cards, sig
-        last = sig
-        await page.wait_for_timeout(400)
-        t += 400
-    return [], last
+async def read_terms(page):
+    """Løbetid og afleveringsgebyr fra betingelserne på siden (standard: 48 mdr. og 600 kr.)."""
+    text = await page.evaluate("document.body.innerText")
+    fee = re.search(r"Afleveringsgebyr:?\s*([\d.]+)", text)
+    months = re.search(r"\((\d+)\s*mdr\.\)", text)
+    return (digits(fee.group(1)) if fee else 600, int(months.group(1)) if months else 48, bool(fee and months))
 
 
-def card_row(c, km, url):
-    """Én række ud fra et kort. Gebyr = samlet pris i leasingperioden - udbetaling - ydelse x måneder."""
-    monthly = next((digits(x) for x in c["prices"] if x.startswith("Mdl")), None)
-    down = next((digits(x) for x in c["prices"] if x.startswith("Første")), None)
-    months = digits(c["period"])
-    m = re.search(r"Samlet pris i leasingperioden \((\d+) mdr\.\) fra:\s*([\d.]+)", c["disclaimer"])
-    if monthly is None or down is None or not months:
-        return None
-    fee = 0
-    if m:
-        fee = digits(m.group(2)) - down - monthly * (digits(m.group(1)) or months)
-        if not 0 <= fee <= 10000:
-            print(f"[cupra] ADVARSEL {c['model']} {c['variant']}: usædvanligt gebyr ({fee}) udledt af samlet pris {m.group(2)}")
-            fee = max(0, fee)
-    return {"model": c["model"], "variant": c["variant"], "monthly": str(monthly), "down": str(down),
-            "months": f"{months} mdr.", "km": f"{km:,}".replace(",", "."), "new_price": "", "fee": str(fee), "link": url}
-
-
-async def scrape_configurator(page, url, out):
-    """Henter alle kombinationer af km og førstegangsydelse for én udstyrsvariant (aflæst direkte fra kortene)."""
+async def scrape_family(page, family, name, out):
+    """Alle kombinationer af km, førstegangsydelse, udstyrslinje og motor for én model."""
+    url = f"{BASE}/online-privatleasing/konfigurator/{family}/"
     await goto(page, url)
-    await page.wait_for_selector("#kilometer-options", timeout=30000)
-    kms = [int(v) for v in await page.eval_on_selector_all(
-        "#kilometer-options option", "els => els.map(e => e.value).filter(v => /^\\d+$/.test(v))")]
-    got, prev_sig, bad = 0, None, []
-    for km in kms:
-        await page.select_option("#kilometer-options", str(km))
-        cards, prev_sig = await settled_cards(page, prev_sig)
-        if not cards:
-            bad.append(km)
-            continue
-        for c in cards:
-            row = card_row(c, km, url)
-            if row:
-                out.append(row); got += 1
-            else:
-                print(f"[cupra] kunne ikke aflæse kort ved {km} km: {c}")
-    if bad:
-        print(f"[cupra] ingen kort for udbetaling fundet ved {bad} km på {url} (valgt km: "
-              f"{await page.eval_on_selector('#kilometer-options', 'e => e.value')!r}, "
-              f"antal kort: {await page.locator('.card-model-configuration').count()})")
+    st = await settled_state(page, lambda s: s["kms"] and s["dps"], timeout=30000)
+    if not st:
+        raise RuntimeError(f"fandt ikke valg for km og førstegangsydelse på {url}")
+    fee, months, found = await read_terms(page)
+    print(f"[cupra] {family}: km {st['kms']}, førstegangsydelse {st['dps']}, løbetid {months} mdr., gebyr {fee} kr."
+          + ("" if found else " (standardværdier - betingelserne blev ikke fundet på siden)"))
+    got, seen = 0, set()
+    for km in st["kms"]:
+        for dp in st["dps"]:
+            await click(page, "Kørsel pr. år", OPT, km)
+            await click(page, "Førstegangsydelse", OPT, dp)
+            cur = await settled_state(page, lambda s: s["km"] == km and s["dp"] == dp and s["lines"])
+            if not cur:
+                print(f"[cupra] {family}: ingen udstyrslinjer ved {km} km og {dp} kr.")
+                continue
+            for line in [l for l in cur["lines"] if not l["disabled"] and digits(l["price"])]:
+                await click(page, "Udstyrslinje", TRIM, line["trim"])
+                tr = await settled_state(page, lambda s, t=line["trim"]: s["trim"] == t and s["motors"])
+                if not tr:
+                    print(f"[cupra] {family}: ingen motorer for {line['trim']} ved {km} km og {dp} kr.")
+                    continue
+                for m in [m for m in tr["motors"] if not m["disabled"] and digits(m["price"])]:
+                    variant = f"{line['trim']} {m['name']}".strip()
+                    key = (variant, km, dp)
+                    if key in seen:
+                        continue
+                    seen.add(key)
+                    out.append({"model": name, "variant": variant, "monthly": str(digits(m["price"])), "down": str(digits(dp)),
+                                "months": f"{months} mdr.", "km": f"{int(km):,}".replace(",", "."), "new_price": "", "fee": str(fee),
+                                "link": f"{url}?km={km}&dp={dp}&trim={line['trim']}"})
+                    got += 1
     return got
+
+
+async def diagnose(page):
+    print(f"[cupra] fandt ingen modelkort på {page.url} (sidetitel: {await page.title()!r})")
+    info = await page.evaluate("""() => ({kort: document.querySelectorAll('article.sf-conversion-flow-card').length,
+        gamle_kort: document.querySelectorAll('.card-model-leasing-list-item').length,
+        flow: document.querySelectorAll('[class*=conversion-flow]').length,
+        overskrifter: [...document.querySelectorAll('h1,h2,h3')].map(e => e.innerText.trim()).filter(Boolean).slice(0, 10)})""")
+    print(f"[cupra] sidens opbygning: {info}")
 
 
 async def scrape(page):
     S.TAG = "cupra"
     S.WARNINGS.clear()
     await goto(page, OVERVIEW)
-    if not await wait_for_cards(page):
-        print(f"[cupra] fandt ikke de gamle modelkort på {page.url} (sidetitel: {await page.title()!r}). Siden ser ud til at være ændret:")
-        await explore(page)
-        raise RuntimeError("Cupra har ændret siden: modelkortene findes ikke længere (se linjerne 'flow-trin' ovenfor)")
-    await scroll(page)
-    models = sorted(await slugs_on_page(page))
-    print(f"[cupra] fandt {len(models)} modeller på oversigten: {models}")
+    families, waited = [], 0
+    while not families and waited < 30000:  # kortene bygges i browseren
+        families = await page.evaluate(FAMILIES_JS)
+        if not families:
+            await page.mouse.wheel(0, 800)
+            await page.wait_for_timeout(1000)
+            waited += 1000
+    if not families:
+        await diagnose(page)
+        raise RuntimeError("fandt ingen modeller på Cupras oversigt")
+    print(f"[cupra] fandt {len(families)} modeller på oversigten: {[f['family'] for f in families]}")
     out = []
-    for slug in models:
-        try:
-            await goto(page, f"{BASE}/online-privatleasing/{slug}/?type=configuration")
-            if not await wait_for_cards(page):
-                raise RuntimeError(f"ingen udstyrsvarianter på modelsiden for {slug}")
-            await scroll(page)
-            variants = sorted(await variants_on_page(page, slug))
-        except Exception as e:
-            S.WARNINGS.append(f"{slug}: {(str(e).splitlines() or [repr(e)])[0][:120]}"); print(f"[cupra] FEJL ved model {S.WARNINGS[-1]}"); continue
-        print(f"[cupra] {slug}: {len(variants)} udstyrsvarianter: {variants}")
+    for f in families:
         before = len(out)
-        for v in variants:
-            try:
-                n = await scrape_configurator(page, f"{BASE}/online-privatleasing/{slug}/{v}/konfigurator/", out)
-                print(f"[cupra] {slug}/{v}: {n} tilbud")
-            except Exception as e:
-                S.WARNINGS.append(f"{slug}/{v}: {(str(e).splitlines() or [repr(e)])[0][:120]}"); print(f"[cupra] FEJL ved {S.WARNINGS[-1]}")
-        # vejledende nypris fra modellens prisside (ligger på cupra.dk, ikke cupradanmark.dk)
-        price_url = f"{PRICE_BASE}/{slug.removeprefix('cupra-')}/"
+        try:
+            n = await scrape_family(page, f["family"], f["name"] or f["family"], out)
+            print(f"[cupra] {f['family']}: {n} tilbud")
+        except Exception as e:
+            S.WARNINGS.append(f"{f['family']}: {(str(e).splitlines() or [repr(e)])[0][:120]}")
+            print(f"[cupra] FEJL ved {S.WARNINGS[-1]}")
+            continue
+        # vejledende nypris fra modellens prisside (ligger på cupra.dk)
+        price_url = f"{PRICE_BASE}/{f['family'].removeprefix('cupra-')}/"
         try:
             await goto(page, price_url)
-            await page.wait_for_selector(".sf-card-auto-pricing-details-item", timeout=20000)
+            await page.wait_for_selector(".sf-card-auto-pricing-details-item", timeout=20000, state="attached")
             cards = await page.evaluate(PRICE_CARDS_JS)
-            print(f"[cupra] {slug}: {len(cards)} vejledende priser fundet på {price_url}"
+            print(f"[cupra] {f['family']}: {len(cards)} vejledende priser fundet på {price_url}"
                   f" (overskrifter: {sorted({c['heading'] for c in cards if c['heading']})})")
             missing = match_prices(out[before:], cards)
         except Exception as e:
-            print(f"[cupra] {slug}: ingen priser fundet på {price_url} ({(str(e).splitlines() or [repr(e)])[0][:80]})")
+            print(f"[cupra] {f['family']}: ingen priser fundet på {price_url} ({(str(e).splitlines() or [repr(e)])[0][:80]})")
             missing = sorted({f"{r['model']} {r['variant']}" for r in out[before:]})
         if missing:
-            print(f"[cupra] {slug}: nypris mangler for {missing} - læg dem i new_prices.yaml")
+            print(f"[cupra] {f['family']}: nypris mangler for {missing} - læg dem i new_prices.yaml")
     if not out:
         raise RuntimeError("ingen leasingtilbud fundet" + (f" ({'; '.join(S.WARNINGS)})" if S.WARNINGS else ""))
     return out
