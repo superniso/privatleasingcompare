@@ -1,16 +1,13 @@
 {
- "updated": "2026-12-31T12:37+00:00",
+ "updated": "2027-01-01T13:05+00:00",
  "status": {
   "vw": {
    "name": "Volkswagen",
-   "state": "delvist",
+   "state": "ok",
    "ok": true,
-   "count": 248,
-   "warnings": [
-    "id4: ingen leasingkort på https://www.volkswagen.dk/app/da/prisliste/id4/leasingpriser/ (sidetitel: 'Volkswagen ID.4 priser – Udforsk pris og udstyr her')",
-    "id5: ingen leasingkort på https://www.volkswagen.dk/app/da/prisliste/id5/leasingpriser/ (sidetitel: 'Volkswagen ID.5 priser – find din foretrukne modelvari"
-   ],
-   "last_ok": "2026-12-31"
+   "count": 296,
+   "warnings": [],
+   "last_ok": "2027-01-01"
   },
   "skoda": {
    "name": "Škoda",
@@ -18,7 +15,7 @@
    "ok": true,
    "count": 145,
    "warnings": [],
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "cupra": {
    "name": "Cupra",
@@ -26,7 +23,7 @@
    "ok": true,
    "count": 39,
    "warnings": [],
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "audi": {
    "name": "Audi",
@@ -34,7 +31,7 @@
    "ok": true,
    "count": 42,
    "warnings": [],
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "hyundai": {
    "name": "Hyundai",
@@ -65,7 +62,7 @@
    "ok": true,
    "count": 55,
    "warnings": [],
-   "last_ok": "2026-12-31"
+   "last_ok": "2027-01-01"
   },
   "mercedes": {
    "name": "Mercedes",
@@ -103,7 +100,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -125,7 +122,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -147,7 +144,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 3095,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -169,7 +166,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -191,7 +188,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -213,7 +210,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -235,7 +232,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 3395,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -257,7 +254,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -279,7 +276,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 3695,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -301,7 +298,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-22",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-22"
   },
   {
@@ -323,7 +320,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -345,7 +342,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 3995,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -367,7 +364,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -389,7 +386,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -411,7 +408,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 3895,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -433,7 +430,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -455,7 +452,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -477,7 +474,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4195,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -499,7 +496,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -521,7 +518,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -543,7 +540,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4095,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -565,7 +562,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -587,7 +584,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -609,7 +606,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4395,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -631,7 +628,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -653,7 +650,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -675,7 +672,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4395,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -697,7 +694,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -719,7 +716,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -741,7 +738,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4695,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -763,7 +760,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -785,7 +782,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -807,7 +804,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4495,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -829,7 +826,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -851,7 +848,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -873,7 +870,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4895,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -895,7 +892,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -917,7 +914,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -939,7 +936,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4995,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -961,7 +958,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -983,7 +980,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -1005,7 +1002,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 5395,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -1027,7 +1024,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -1049,7 +1046,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -1071,7 +1068,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 5295,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -1093,7 +1090,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -1115,7 +1112,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -1137,7 +1134,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 5695,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -1159,7 +1156,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -1181,7 +1178,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -1203,7 +1200,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 5395,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -1225,7 +1222,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -1247,7 +1244,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -1269,7 +1266,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 5795,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -1291,7 +1288,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -1313,7 +1310,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -1335,7 +1332,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 3295,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -1357,7 +1354,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -1379,7 +1376,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -1401,7 +1398,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 3595,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -1423,7 +1420,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -1445,7 +1442,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -1467,7 +1464,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 3495,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -1489,7 +1486,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -1511,7 +1508,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -1533,7 +1530,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 3795,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -1555,7 +1552,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -1577,7 +1574,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -1599,7 +1596,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 3795,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -1621,7 +1618,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -1643,7 +1640,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -1665,7 +1662,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4095,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -1687,7 +1684,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -1709,7 +1706,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -1731,7 +1728,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 3995,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -1753,7 +1750,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -1775,7 +1772,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -1797,7 +1794,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4395,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -1819,7 +1816,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -1841,7 +1838,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -1863,7 +1860,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4395,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -1885,7 +1882,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -1907,7 +1904,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -1929,7 +1926,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4795,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -1951,7 +1948,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -1973,7 +1970,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -1995,7 +1992,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4695,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -2017,7 +2014,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -2039,7 +2036,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -2061,7 +2058,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 5095,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -2083,7 +2080,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -2105,7 +2102,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -2127,7 +2124,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4795,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -2149,7 +2146,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -2171,7 +2168,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4995,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -2193,7 +2190,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-cross/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 5295,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -2215,7 +2212,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 2995,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -2237,7 +2234,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 3295,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -2259,7 +2256,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 3495,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -2281,7 +2278,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 3695,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -2303,7 +2300,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 3795,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -2325,7 +2322,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4195,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -2347,7 +2344,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -2369,7 +2366,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -2391,7 +2388,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -2413,7 +2410,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4995,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -2435,7 +2432,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 3995,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -2457,7 +2454,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -2479,7 +2476,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -2501,7 +2498,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -2523,7 +2520,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 5295,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -2545,7 +2542,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4195,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -2567,7 +2564,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -2589,7 +2586,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -2611,7 +2608,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -2633,7 +2630,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 5595,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -2655,7 +2652,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4495,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -2677,7 +2674,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -2699,7 +2696,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -2721,7 +2718,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -2743,7 +2740,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 5995,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -2765,7 +2762,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4695,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -2787,7 +2784,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -2809,7 +2806,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -2831,7 +2828,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -2853,7 +2850,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 6295,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -2875,7 +2872,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 5195,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -2897,7 +2894,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -2919,7 +2916,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -2941,7 +2938,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -2963,7 +2960,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 6795,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -2985,7 +2982,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 5495,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3007,7 +3004,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -3029,7 +3026,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -3051,7 +3048,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -3073,7 +3070,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 7295,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3095,7 +3092,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -3117,7 +3114,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -3139,7 +3136,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -3161,7 +3158,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -3183,7 +3180,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 7495,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3205,7 +3202,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -3227,7 +3224,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 3595,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3249,7 +3246,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 3795,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3271,7 +3268,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 3995,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3293,7 +3290,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4495,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3315,7 +3312,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -3337,7 +3334,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 3795,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3359,7 +3356,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 3995,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3381,7 +3378,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4195,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3403,7 +3400,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4795,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3425,7 +3422,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -3447,7 +3444,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4095,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3469,7 +3466,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4395,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3491,7 +3488,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4595,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3513,7 +3510,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 5195,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3535,7 +3532,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 3995,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3557,7 +3554,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4295,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3579,7 +3576,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4595,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3601,7 +3598,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4895,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3623,7 +3620,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 5495,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3645,7 +3642,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -3667,7 +3664,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4795,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3689,7 +3686,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 5095,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3711,7 +3708,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 5395,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3733,7 +3730,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 6095,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3755,7 +3752,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4795,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3777,7 +3774,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 5195,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3799,7 +3796,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 5495,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3821,7 +3818,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 5795,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3843,7 +3840,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 6495,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3865,7 +3862,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4895,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3887,7 +3884,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 5295,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3909,7 +3906,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 5695,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3931,7 +3928,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 5995,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3953,7 +3950,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id-tiguan/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 6695,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -3975,7 +3972,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-22",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-22"
   },
   {
@@ -3997,7 +3994,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-22",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4019,7 +4016,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-22",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-22"
   },
   {
@@ -4041,7 +4038,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-22",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4063,7 +4060,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-22",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4085,7 +4082,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-22",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-22"
   },
   {
@@ -4107,7 +4104,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-22",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4129,7 +4126,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-22",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4151,7 +4148,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-22",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4173,7 +4170,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4195,7 +4192,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4217,7 +4214,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4239,7 +4236,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -4261,7 +4258,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4283,7 +4280,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4305,7 +4302,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -4327,7 +4324,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4349,7 +4346,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4371,7 +4368,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4393,7 +4390,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4415,7 +4412,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4437,7 +4434,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -4459,7 +4456,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4481,7 +4478,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4503,7 +4500,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4525,7 +4522,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4547,7 +4544,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4569,7 +4566,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -4591,7 +4588,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4613,7 +4610,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4635,7 +4632,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -4657,7 +4654,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4679,7 +4676,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4701,7 +4698,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -4723,7 +4720,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4745,7 +4742,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4767,7 +4764,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -4789,7 +4786,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4811,7 +4808,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4833,7 +4830,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -4855,7 +4852,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4877,7 +4874,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4899,7 +4896,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -4921,7 +4918,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -4943,7 +4940,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -4965,7 +4962,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -4987,7 +4984,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -5009,7 +5006,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -5031,7 +5028,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -5053,7 +5050,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -5075,7 +5072,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -5097,7 +5094,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -5119,7 +5116,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -5141,7 +5138,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -5163,7 +5160,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -5185,7 +5182,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -5207,7 +5204,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -5229,7 +5226,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -5251,7 +5248,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -5273,7 +5270,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -5295,7 +5292,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -5317,7 +5314,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -5339,7 +5336,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -5361,7 +5358,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -5383,7 +5380,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -5405,7 +5402,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -5427,7 +5424,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -5449,7 +5446,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -5471,7 +5468,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -5493,7 +5490,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -5515,7 +5512,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-12"
   },
   {
@@ -5537,7 +5534,7 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id3-neo/leasingpriser/",
    "first_seen": "2026-12-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -5559,9 +5556,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id4/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 3095,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-11-12",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-11-12"
   },
   {
    "id": "vw|ID.4 Style|286 hk|48|10000|25000",
@@ -5582,9 +5578,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id4/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 3595,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-11-12",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-11-12"
   },
   {
    "id": "vw|ID.4 Style|286 hk|48|10000|10000",
@@ -5605,9 +5600,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id4/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4195,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-11-12",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-11-12"
   },
   {
    "id": "vw|ID.4 Style|286 hk|48|15000|10000",
@@ -5628,9 +5622,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id4/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-11-12",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-11-12"
   },
   {
    "id": "vw|ID.4 Style|286 hk|48|20000|10000",
@@ -5651,9 +5644,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id4/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-11-12",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-11-12"
   },
   {
    "id": "vw|ID.4 Style|286 hk|48|25000|10000",
@@ -5674,9 +5666,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id4/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 5295,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-12-23",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-12-23"
   },
   {
    "id": "vw|ID.4 Style|286 hk|48|30000|10000",
@@ -5697,9 +5688,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id4/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-11-12",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-11-12"
   },
   {
    "id": "vw|ID.4 Style|286 hk|48|40000|10000",
@@ -5720,9 +5710,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id4/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-11-12",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-11-12"
   },
   {
    "id": "vw|ID.4 Style|286 hk|48|50000|10000",
@@ -5743,9 +5732,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id4/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 6395,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-12-23",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-12-23"
   },
   {
    "id": "vw|ID.4 Style|286 hk|48|55000|10000",
@@ -5766,9 +5754,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id4/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 6595,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-12-23",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-12-23"
   },
   {
    "id": "vw|ID.4 Style|286 hk|48|15000|25000",
@@ -5789,9 +5776,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id4/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-11-12",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-11-12"
   },
   {
    "id": "vw|ID.4 Style|286 hk|48|20000|25000",
@@ -5812,9 +5798,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id4/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-11-12",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-11-12"
   },
   {
    "id": "vw|ID.4 Style|286 hk|48|25000|25000",
@@ -5835,9 +5820,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id4/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4695,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-12-23",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-12-23"
   },
   {
    "id": "vw|ID.4 Style|286 hk|48|30000|25000",
@@ -5858,9 +5842,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id4/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4995,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-12-23",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-12-23"
   },
   {
    "id": "vw|ID.4 Style|286 hk|48|40000|25000",
@@ -5881,9 +5864,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id4/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-11-12",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-11-12"
   },
   {
    "id": "vw|ID.4 Style|286 hk|48|50000|25000",
@@ -5904,9 +5886,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id4/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 5795,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-12-23",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-12-23"
   },
   {
    "id": "vw|ID.4 Style|286 hk|48|55000|25000",
@@ -5927,9 +5908,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id4/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 6095,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-12-23",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-12-23"
   },
   {
    "id": "vw|ID.4 Style|286 hk|48|15000|45000",
@@ -5950,9 +5930,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id4/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-11-12",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-11-12"
   },
   {
    "id": "vw|ID.4 Style|286 hk|48|20000|45000",
@@ -5973,9 +5952,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id4/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-11-12",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-11-12"
   },
   {
    "id": "vw|ID.4 Style|286 hk|48|25000|45000",
@@ -5996,9 +5974,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id4/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4195,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-12-23",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-12-23"
   },
   {
    "id": "vw|ID.4 Style|286 hk|48|30000|45000",
@@ -6019,9 +5996,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id4/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4495,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-12-23",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-12-23"
   },
   {
    "id": "vw|ID.4 Style|286 hk|48|40000|45000",
@@ -6042,9 +6018,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id4/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-11-12",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-11-12"
   },
   {
    "id": "vw|ID.4 Style|286 hk|48|50000|45000",
@@ -6065,9 +6040,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id4/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 5395,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-12-23",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-12-23"
   },
   {
    "id": "vw|ID.4 Style|286 hk|48|55000|45000",
@@ -6088,9 +6062,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id4/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 5595,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-12-23",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-12-23"
   },
   {
    "id": "vw|ID.5 Style|286 hk|48|10000|45000",
@@ -6111,9 +6084,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id5/leasingpriser/",
    "first_seen": "2026-12-03",
    "prev_monthly": null,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-11-12",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-11-12"
   },
   {
    "id": "vw|ID.5 Style|286 hk|48|10000|25000",
@@ -6134,9 +6106,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id5/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 3595,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-11-12",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-11-12"
   },
   {
    "id": "vw|ID.5 Style|286 hk|48|10000|10000",
@@ -6157,9 +6128,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id5/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4195,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-11-12",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-11-12"
   },
   {
    "id": "vw|ID.5 Style|286 hk|48|15000|10000",
@@ -6180,9 +6150,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id5/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4695,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-12-29",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-12-29"
   },
   {
    "id": "vw|ID.5 Style|286 hk|48|20000|10000",
@@ -6203,9 +6172,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id5/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4995,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-12-29",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-12-29"
   },
   {
    "id": "vw|ID.5 Style|286 hk|48|25000|10000",
@@ -6226,9 +6194,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id5/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 5195,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-12-29",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-12-29"
   },
   {
    "id": "vw|ID.5 Style|286 hk|48|30000|10000",
@@ -6249,9 +6216,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id5/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 5495,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-12-29",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-12-29"
   },
   {
    "id": "vw|ID.5 Style|286 hk|48|40000|10000",
@@ -6272,9 +6238,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id5/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-11-12",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-11-12"
   },
   {
    "id": "vw|ID.5 Style|286 hk|48|50000|10000",
@@ -6295,9 +6260,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id5/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 6295,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-12-29",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-12-29"
   },
   {
    "id": "vw|ID.5 Style|286 hk|48|55000|10000",
@@ -6318,9 +6282,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id5/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 6495,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-12-29",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-12-29"
   },
   {
    "id": "vw|ID.5 Style|286 hk|48|15000|25000",
@@ -6341,9 +6304,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id5/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4095,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-12-29",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-12-29"
   },
   {
    "id": "vw|ID.5 Style|286 hk|48|20000|25000",
@@ -6364,9 +6326,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id5/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4395,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-12-29",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-12-29"
   },
   {
    "id": "vw|ID.5 Style|286 hk|48|25000|25000",
@@ -6387,9 +6348,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id5/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4595,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-12-29",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-12-29"
   },
   {
    "id": "vw|ID.5 Style|286 hk|48|30000|25000",
@@ -6410,9 +6370,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id5/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 4895,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-12-29",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-12-29"
   },
   {
    "id": "vw|ID.5 Style|286 hk|48|40000|25000",
@@ -6433,9 +6392,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id5/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-11-12",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-11-12"
   },
   {
    "id": "vw|ID.5 Style|286 hk|48|50000|25000",
@@ -6456,9 +6414,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id5/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": null,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-11-12",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-11-12"
   },
   {
    "id": "vw|ID.5 Style|286 hk|48|55000|25000",
@@ -6479,9 +6436,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id5/leasingpriser/",
    "first_seen": "2026-11-12",
    "prev_monthly": 5995,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-12-29",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-12-29"
   },
   {
    "id": "vw|ID.5 Style|286 hk|48|15000|45000",
@@ -6502,9 +6458,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id5/leasingpriser/",
    "first_seen": "2026-12-03",
    "prev_monthly": 3595,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-12-29",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-12-29"
   },
   {
    "id": "vw|ID.5 Style|286 hk|48|20000|45000",
@@ -6525,9 +6480,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id5/leasingpriser/",
    "first_seen": "2026-12-03",
    "prev_monthly": 3895,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-12-29",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-12-29"
   },
   {
    "id": "vw|ID.5 Style|286 hk|48|25000|45000",
@@ -6548,9 +6502,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id5/leasingpriser/",
    "first_seen": "2026-12-03",
    "prev_monthly": 4095,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-12-29",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-12-29"
   },
   {
    "id": "vw|ID.5 Style|286 hk|48|30000|45000",
@@ -6571,9 +6524,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id5/leasingpriser/",
    "first_seen": "2026-12-03",
    "prev_monthly": 4395,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-12-29",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-12-29"
   },
   {
    "id": "vw|ID.5 Style|286 hk|48|40000|45000",
@@ -6594,9 +6546,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id5/leasingpriser/",
    "first_seen": "2026-12-03",
    "prev_monthly": null,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-11-12",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-11-12"
   },
   {
    "id": "vw|ID.5 Style|286 hk|48|50000|45000",
@@ -6617,9 +6568,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id5/leasingpriser/",
    "first_seen": "2026-12-03",
    "prev_monthly": null,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-11-12",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-11-12"
   },
   {
    "id": "vw|ID.5 Style|286 hk|48|55000|45000",
@@ -6640,9 +6590,8 @@
    "link": "https://www.volkswagen.dk/app/da/prisliste/id5/leasingpriser/",
    "first_seen": "2026-12-03",
    "prev_monthly": 5495,
-   "fetched": "2026-12-30T12:08+00:00",
-   "last_changed": "2026-12-29",
-   "stale": true
+   "fetched": "2027-01-01T13:05+00:00",
+   "last_changed": "2026-12-29"
   },
   {
    "id": "skoda|Elroq 60 Selection|190 hk|48|10000|29995",
@@ -6663,7 +6612,7 @@
    "link": "https://ww4.skoda.dk/prislister/elroq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -6685,7 +6634,7 @@
    "link": "https://ww4.skoda.dk/prislister/elroq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -6707,7 +6656,7 @@
    "link": "https://ww4.skoda.dk/prislister/elroq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -6729,7 +6678,7 @@
    "link": "https://ww4.skoda.dk/prislister/elroq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -6751,7 +6700,7 @@
    "link": "https://ww4.skoda.dk/prislister/elroq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -6773,7 +6722,7 @@
    "link": "https://ww4.skoda.dk/prislister/elroq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -6795,7 +6744,7 @@
    "link": "https://ww4.skoda.dk/prislister/elroq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -6817,7 +6766,7 @@
    "link": "https://ww4.skoda.dk/prislister/elroq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -6839,7 +6788,7 @@
    "link": "https://ww4.skoda.dk/prislister/elroq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -6861,7 +6810,7 @@
    "link": "https://ww4.skoda.dk/prislister/elroq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -6883,7 +6832,7 @@
    "link": "https://ww4.skoda.dk/prislister/elroq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -6905,7 +6854,7 @@
    "link": "https://ww4.skoda.dk/prislister/elroq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -6927,7 +6876,7 @@
    "link": "https://ww4.skoda.dk/prislister/elroq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -6949,7 +6898,7 @@
    "link": "https://ww4.skoda.dk/prislister/elroq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -6971,7 +6920,7 @@
    "link": "https://ww4.skoda.dk/prislister/elroq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -6993,7 +6942,7 @@
    "link": "https://ww4.skoda.dk/prislister/elroq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -7015,7 +6964,7 @@
    "link": "https://ww4.skoda.dk/prislister/elroq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -7037,7 +6986,7 @@
    "link": "https://ww4.skoda.dk/prislister/elroq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -7059,7 +7008,7 @@
    "link": "https://ww4.skoda.dk/prislister/elroq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -7081,7 +7030,7 @@
    "link": "https://ww4.skoda.dk/prislister/elroq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -7103,7 +7052,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -7125,7 +7074,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -7147,7 +7096,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -7169,7 +7118,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 4295,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -7191,7 +7140,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -7213,7 +7162,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 4995,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -7235,7 +7184,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 5095,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -7257,7 +7206,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -7279,7 +7228,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -7301,7 +7250,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 5340,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -7323,7 +7272,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -7345,7 +7294,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -7367,7 +7316,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 5650,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -7389,7 +7338,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -7411,7 +7360,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -7433,7 +7382,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 5940,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -7455,7 +7404,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -7477,7 +7426,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -7499,7 +7448,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 6280,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -7521,7 +7470,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -7543,7 +7492,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -7565,7 +7514,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 4540,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -7587,7 +7536,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 5250,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -7609,7 +7558,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -7631,7 +7580,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -7653,7 +7602,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 4860,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -7675,7 +7624,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 5620,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -7697,7 +7646,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -7719,7 +7668,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -7741,7 +7690,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 5150,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -7763,7 +7712,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 5940,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -7785,7 +7734,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-17"
   },
   {
@@ -7807,7 +7756,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 4410,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -7829,7 +7778,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 5500,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -7851,7 +7800,7 @@
    "link": "https://ww4.skoda.dk/prislister/enyaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 6310,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-23"
   },
   {
@@ -7873,7 +7822,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -7895,7 +7844,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -7917,7 +7866,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -7939,7 +7888,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -7961,7 +7910,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -7983,7 +7932,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8005,7 +7954,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8027,7 +7976,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8049,7 +7998,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8071,7 +8020,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8093,7 +8042,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8115,7 +8064,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8137,7 +8086,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8159,7 +8108,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8181,7 +8130,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8203,7 +8152,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8225,7 +8174,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8247,7 +8196,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8269,7 +8218,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8291,7 +8240,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8313,7 +8262,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8335,7 +8284,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8357,7 +8306,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8379,7 +8328,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8401,7 +8350,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8423,7 +8372,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8445,7 +8394,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8467,7 +8416,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8489,7 +8438,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8511,7 +8460,7 @@
    "link": "https://ww4.skoda.dk/prislister/epiq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8533,7 +8482,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 3495,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8555,7 +8504,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8577,7 +8526,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 4295,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8599,7 +8548,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 4595,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8621,7 +8570,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 4895,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8643,7 +8592,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 5095,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8665,7 +8614,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8687,7 +8636,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 5395,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8709,7 +8658,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 5695,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8731,7 +8680,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 5995,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8753,7 +8702,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 6195,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8775,7 +8724,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 6795,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8797,7 +8746,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 4825,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8819,7 +8768,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8841,7 +8790,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 5655,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8863,7 +8812,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 6265,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8885,7 +8834,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 6475,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8907,7 +8856,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 7075,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8929,7 +8878,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 5025,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8951,7 +8900,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8973,7 +8922,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 5905,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -8995,7 +8944,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 6525,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9017,7 +8966,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 6735,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9039,7 +8988,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 7345,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9061,7 +9010,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 5345,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9083,7 +9032,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9105,7 +9054,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 6305,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9127,7 +9076,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 6935,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9149,7 +9098,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 7165,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9171,7 +9120,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 7775,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9193,7 +9142,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9215,7 +9164,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9237,7 +9186,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9259,7 +9208,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9281,7 +9230,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9303,7 +9252,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9325,7 +9274,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 3725,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9347,7 +9296,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9369,7 +9318,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 4565,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9391,7 +9340,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 5175,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9413,7 +9362,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 5375,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9435,7 +9384,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 5985,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9457,7 +9406,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 3935,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9479,7 +9428,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9501,7 +9450,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 4815,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9523,7 +9472,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 5435,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9545,7 +9494,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 5645,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9567,7 +9516,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 6255,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9589,7 +9538,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 4265,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9611,7 +9560,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9633,7 +9582,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 5225,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9655,7 +9604,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 5855,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9677,7 +9626,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 6085,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9699,7 +9648,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-11-17",
    "prev_monthly": 6705,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9721,7 +9670,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9743,7 +9692,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9765,7 +9714,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9787,7 +9736,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9809,7 +9758,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9831,7 +9780,7 @@
    "link": "https://ww4.skoda.dk/prislister/peaq/leasingpriser/",
    "first_seen": "2026-12-24",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -9853,7 +9802,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-raval/?km=10000&dp=4995&trim=Plus",
    "first_seen": "2026-11-23",
    "prev_monthly": 2895,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-18"
   },
   {
@@ -9875,7 +9824,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-raval/?km=10000&dp=4995&trim=Endurance",
    "first_seen": "2026-12-19",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-19"
   },
   {
@@ -9897,7 +9846,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-raval/?km=10000&dp=14995&trim=Plus",
    "first_seen": "2026-11-23",
    "prev_monthly": 2295,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-18"
   },
   {
@@ -9919,7 +9868,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-raval/?km=10000&dp=14995&trim=Endurance",
    "first_seen": "2026-12-19",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-19"
   },
   {
@@ -9941,7 +9890,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-raval/?km=10000&dp=14995&trim=VZ",
    "first_seen": "2026-12-19",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-19"
   },
   {
@@ -9963,7 +9912,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-raval/?km=15000&dp=4995&trim=Plus",
    "first_seen": "2026-11-23",
    "prev_monthly": 3065,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-18"
   },
   {
@@ -9985,7 +9934,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-raval/?km=15000&dp=4995&trim=Endurance",
    "first_seen": "2026-12-19",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-19"
   },
   {
@@ -10007,7 +9956,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-raval/?km=15000&dp=14995&trim=Plus",
    "first_seen": "2026-11-23",
    "prev_monthly": 2475,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-18"
   },
   {
@@ -10029,7 +9978,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-raval/?km=15000&dp=14995&trim=Endurance",
    "first_seen": "2026-12-19",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-19"
   },
   {
@@ -10051,7 +10000,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-raval/?km=15000&dp=14995&trim=VZ",
    "first_seen": "2026-12-19",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-19"
   },
   {
@@ -10073,7 +10022,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-raval/?km=20000&dp=4995&trim=Plus",
    "first_seen": "2026-11-23",
    "prev_monthly": 3225,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-18"
   },
   {
@@ -10095,7 +10044,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-raval/?km=20000&dp=4995&trim=Endurance",
    "first_seen": "2026-12-19",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-19"
   },
   {
@@ -10117,7 +10066,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-raval/?km=20000&dp=14995&trim=Plus",
    "first_seen": "2026-11-23",
    "prev_monthly": 2649,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-18"
   },
   {
@@ -10139,7 +10088,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-raval/?km=20000&dp=14995&trim=Endurance",
    "first_seen": "2026-12-19",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-19"
   },
   {
@@ -10161,7 +10110,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-raval/?km=20000&dp=14995&trim=VZ",
    "first_seen": "2026-12-19",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-19"
   },
   {
@@ -10183,7 +10132,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-born/?km=10000&dp=4995&trim=Plus",
    "first_seen": "2026-12-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-23"
   },
   {
@@ -10205,7 +10154,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-born/?km=10000&dp=4995&trim=Endurance",
    "first_seen": "2026-12-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-17"
   },
   {
@@ -10227,7 +10176,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-born/?km=10000&dp=14995&trim=Plus",
    "first_seen": "2026-12-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-23"
   },
   {
@@ -10249,7 +10198,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-born/?km=10000&dp=14995&trim=Endurance",
    "first_seen": "2026-12-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-23"
   },
   {
@@ -10271,7 +10220,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-born/?km=10000&dp=29995&trim=Plus",
    "first_seen": "2026-12-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-23"
   },
   {
@@ -10293,7 +10242,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-born/?km=10000&dp=29995&trim=Endurance",
    "first_seen": "2026-12-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-23"
   },
   {
@@ -10315,7 +10264,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-born/?km=15000&dp=4995&trim=Plus",
    "first_seen": "2026-12-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-23"
   },
   {
@@ -10337,7 +10286,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-born/?km=15000&dp=4995&trim=Endurance",
    "first_seen": "2026-12-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-17"
   },
   {
@@ -10359,7 +10308,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-born/?km=15000&dp=14995&trim=Plus",
    "first_seen": "2026-12-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-23"
   },
   {
@@ -10381,7 +10330,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-born/?km=15000&dp=14995&trim=Endurance",
    "first_seen": "2026-12-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-23"
   },
   {
@@ -10403,7 +10352,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-born/?km=15000&dp=29995&trim=Plus",
    "first_seen": "2026-12-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-23"
   },
   {
@@ -10425,7 +10374,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-born/?km=15000&dp=29995&trim=Endurance",
    "first_seen": "2026-12-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-23"
   },
   {
@@ -10447,7 +10396,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-born/?km=20000&dp=4995&trim=Plus",
    "first_seen": "2026-12-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-23"
   },
   {
@@ -10469,7 +10418,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-born/?km=20000&dp=4995&trim=Endurance",
    "first_seen": "2026-12-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-17"
   },
   {
@@ -10491,7 +10440,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-born/?km=20000&dp=14995&trim=Plus",
    "first_seen": "2026-12-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-23"
   },
   {
@@ -10513,7 +10462,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-born/?km=20000&dp=14995&trim=Endurance",
    "first_seen": "2026-12-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-23"
   },
   {
@@ -10535,7 +10484,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-born/?km=20000&dp=29995&trim=Plus",
    "first_seen": "2026-12-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-23"
   },
   {
@@ -10557,7 +10506,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-born/?km=20000&dp=29995&trim=Endurance",
    "first_seen": "2026-12-17",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-23"
   },
   {
@@ -10579,7 +10528,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-tavascan/?km=10000&dp=19995&trim=Adrenaline Black Edition",
    "first_seen": "2026-11-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-23"
   },
   {
@@ -10601,7 +10550,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-tavascan/?km=10000&dp=39995&trim=Adrenaline Black Edition",
    "first_seen": "2026-12-28",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-26"
   },
   {
@@ -10623,7 +10572,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-tavascan/?km=15000&dp=19995&trim=Adrenaline Black Edition",
    "first_seen": "2026-11-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-23"
   },
   {
@@ -10645,7 +10594,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-tavascan/?km=15000&dp=39995&trim=Adrenaline Black Edition",
    "first_seen": "2026-12-28",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-26"
   },
   {
@@ -10667,7 +10616,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-tavascan/?km=20000&dp=19995&trim=Adrenaline Black Edition",
    "first_seen": "2026-11-23",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-23"
   },
   {
@@ -10689,7 +10638,7 @@
    "link": "https://www.cupra.dk/online-privatleasing/konfigurator/cupra-tavascan/?km=20000&dp=39995&trim=Adrenaline Black Edition",
    "first_seen": "2026-12-28",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-26"
   },
   {
@@ -10711,7 +10660,7 @@
    "link": "https://ww4.audi.dk/priser/a2-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-16"
   },
   {
@@ -10733,7 +10682,7 @@
    "link": "https://ww4.audi.dk/priser/a2-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-16"
   },
   {
@@ -10755,7 +10704,7 @@
    "link": "https://ww4.audi.dk/priser/a2-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-16"
   },
   {
@@ -10777,7 +10726,7 @@
    "link": "https://ww4.audi.dk/priser/a2-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-16"
   },
   {
@@ -10799,7 +10748,7 @@
    "link": "https://ww4.audi.dk/priser/a2-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-16"
   },
   {
@@ -10821,7 +10770,7 @@
    "link": "https://ww4.audi.dk/priser/a2-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-16"
   },
   {
@@ -10843,7 +10792,7 @@
    "link": "https://ww4.audi.dk/priser/a2-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-16"
   },
   {
@@ -10865,7 +10814,7 @@
    "link": "https://ww4.audi.dk/priser/a2-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-16"
   },
   {
@@ -10887,7 +10836,7 @@
    "link": "https://ww4.audi.dk/priser/a2-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-16"
   },
   {
@@ -10909,7 +10858,7 @@
    "link": "https://ww4.audi.dk/priser/a2-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-16"
   },
   {
@@ -10931,7 +10880,7 @@
    "link": "https://ww4.audi.dk/priser/a2-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-16"
   },
   {
@@ -10953,7 +10902,7 @@
    "link": "https://ww4.audi.dk/priser/a2-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-16"
   },
   {
@@ -10975,7 +10924,7 @@
    "link": "https://ww4.audi.dk/priser/a2-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-16"
   },
   {
@@ -10997,7 +10946,7 @@
    "link": "https://ww4.audi.dk/priser/a2-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-16"
   },
   {
@@ -11019,7 +10968,7 @@
    "link": "https://ww4.audi.dk/priser/a2-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-16"
   },
   {
@@ -11041,7 +10990,7 @@
    "link": "https://ww4.audi.dk/priser/a2-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-16"
   },
   {
@@ -11063,7 +11012,7 @@
    "link": "https://ww4.audi.dk/priser/a2-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-16"
   },
   {
@@ -11085,7 +11034,7 @@
    "link": "https://ww4.audi.dk/priser/a2-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-16"
   },
   {
@@ -11107,7 +11056,7 @@
    "link": "https://ww4.audi.dk/priser/q4-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": 3895,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -11129,7 +11078,7 @@
    "link": "https://ww4.audi.dk/priser/q4-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": 4295,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -11151,7 +11100,7 @@
    "link": "https://ww4.audi.dk/priser/q4-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": 4495,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -11173,7 +11122,7 @@
    "link": "https://ww4.audi.dk/priser/q4-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": 4895,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -11195,7 +11144,7 @@
    "link": "https://ww4.audi.dk/priser/q4-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": 4795,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -11217,7 +11166,7 @@
    "link": "https://ww4.audi.dk/priser/q4-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": 5195,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -11239,7 +11188,7 @@
    "link": "https://ww4.audi.dk/priser/q4-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": 5195,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -11261,7 +11210,7 @@
    "link": "https://ww4.audi.dk/priser/q4-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": 5695,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -11283,7 +11232,7 @@
    "link": "https://ww4.audi.dk/priser/q4-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": 4195,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -11305,7 +11254,7 @@
    "link": "https://ww4.audi.dk/priser/q4-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": 4595,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -11327,7 +11276,7 @@
    "link": "https://ww4.audi.dk/priser/q4-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": 4595,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -11349,7 +11298,7 @@
    "link": "https://ww4.audi.dk/priser/q4-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": 5095,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -11371,7 +11320,7 @@
    "link": "https://ww4.audi.dk/priser/q4-sportback-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": 4395,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -11393,7 +11342,7 @@
    "link": "https://ww4.audi.dk/priser/q4-sportback-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": 4795,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -11415,7 +11364,7 @@
    "link": "https://ww4.audi.dk/priser/q4-sportback-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": 4995,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -11437,7 +11386,7 @@
    "link": "https://ww4.audi.dk/priser/q4-sportback-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": 5395,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -11459,7 +11408,7 @@
    "link": "https://ww4.audi.dk/priser/q4-sportback-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": 5295,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -11481,7 +11430,7 @@
    "link": "https://ww4.audi.dk/priser/q4-sportback-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": 5695,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -11503,7 +11452,7 @@
    "link": "https://ww4.audi.dk/priser/q4-sportback-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": 5695,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -11525,7 +11474,7 @@
    "link": "https://ww4.audi.dk/priser/q4-sportback-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": 6195,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -11547,7 +11496,7 @@
    "link": "https://ww4.audi.dk/priser/q4-sportback-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": 4695,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -11569,7 +11518,7 @@
    "link": "https://ww4.audi.dk/priser/q4-sportback-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": 5095,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -11591,7 +11540,7 @@
    "link": "https://ww4.audi.dk/priser/q4-sportback-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": 5095,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -11613,7 +11562,7 @@
    "link": "https://ww4.audi.dk/priser/q4-sportback-e-tron/leasingpriser/",
    "first_seen": "2026-11-16",
    "prev_monthly": 5595,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-24"
   },
   {
@@ -11635,7 +11584,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-25"
   },
   {
@@ -11657,7 +11606,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-25"
   },
   {
@@ -11679,7 +11628,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-25"
   },
   {
@@ -11701,7 +11650,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-25"
   },
   {
@@ -11723,7 +11672,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-25"
   },
   {
@@ -11745,7 +11694,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 5844,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -11767,7 +11716,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-25"
   },
   {
@@ -11789,7 +11738,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-25"
   },
   {
@@ -11811,7 +11760,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-25"
   },
   {
@@ -11833,7 +11782,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-25"
   },
   {
@@ -11855,7 +11804,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-25"
   },
   {
@@ -11877,7 +11826,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 5954,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -11899,7 +11848,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 5953,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -11921,7 +11870,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 6461,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -11943,7 +11892,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 7013,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -11965,7 +11914,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 7236,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -11987,7 +11936,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 7454,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12009,7 +11958,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 6452,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12031,7 +11980,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 6787,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12053,7 +12002,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 7339,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12075,7 +12024,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 7563,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12097,7 +12046,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 7781,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12119,7 +12068,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 7204,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12141,7 +12090,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 7539,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12163,7 +12112,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 8091,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12185,7 +12134,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 8314,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12207,7 +12156,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 8531,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12229,7 +12178,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 7313,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12251,7 +12200,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 7871,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12273,7 +12222,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 8091,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12295,7 +12244,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 8064,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12317,7 +12266,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 8624,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12339,7 +12288,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 8841,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12361,7 +12310,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 11575,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12383,7 +12332,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 12142,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12405,7 +12354,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 12689,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12427,7 +12376,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-12-28",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12449,7 +12398,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-25"
   },
   {
@@ -12471,7 +12420,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 4935,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12493,7 +12442,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 5900,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12515,7 +12464,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 6169,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12537,7 +12486,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 6391,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12559,7 +12508,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 6000,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12581,7 +12530,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 6463,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12603,7 +12552,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 7018,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12625,7 +12574,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 7243,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12647,7 +12596,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 7465,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12669,7 +12618,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": null,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-11-25"
   },
   {
@@ -12691,7 +12640,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 6669,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12713,7 +12662,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 7495,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12735,7 +12684,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 8147,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12757,7 +12706,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 6846,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12779,7 +12728,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 7510,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12801,7 +12750,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 8168,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   },
   {
@@ -12823,7 +12772,7 @@
    "link": "https://www.bmw.dk/da/bmw-financial-services-oversikt/tilbud/privatleasing-og-lan.html",
    "first_seen": "2026-11-25",
    "prev_monthly": 14202,
-   "fetched": "2026-12-31T12:37+00:00",
+   "fetched": "2027-01-01T13:05+00:00",
    "last_changed": "2026-12-28"
   }
  ]
